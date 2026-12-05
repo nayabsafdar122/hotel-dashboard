@@ -1,0 +1,23 @@
+{
+  "name": "hotel-management-dashboard",
+  "version": "1.0.0",
+  "description": "Secure hotel management dashboard with Admin and Manager roles",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node --no-warnings server/server.js",
+    "dev": "node --no-warnings --watch server/server.js",
+    "reset": "node -e \"require('fs').rmSync('data',{recursive:true,force:true});console.log('Database deleted. Run npm start to recreate it.')\""
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  }
+}

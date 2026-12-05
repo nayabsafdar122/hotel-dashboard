@@ -1,0 +1,13 @@
+.demo-role { flex: 1; display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 12px; border: 1px solid rgba(224,178,91,.35); background: rgba(224,178,91,.08); color: #f3e3bd; cursor: pointer; text-align: left; transition: all .25s var(--ease); }
+.demo-role:hover { background: rgba(224,178,91,.18); transform: translateY(-2px); border-color: rgba(224,178,91,.7); }
+.demo-role .ic { color: var(--gold-2); }
+.demo-role b { display: block; font-size: 13px; } .demo-role small { font-size: 11px; color: #a8a088; }
+.demo-note { display: flex; gap: 8px; font-size: 12px; color: #8d97bb; margin: -8px 0 18px; line-height: 1.45; }
+.demo-note .ic { width: 15px; height: 15px; flex: none; margin-top: 1px; color: var(--gold-2); }
+.demo-note b { color: #d9dff3; }
+.demo-badge { position: fixed; left: 16px; bottom: 16px; z-index: 40; display: flex; gap: 6px; align-items: center; padding: 7px 12px; border-radius: 99px; font-size: 12px; font-weight: 600; color: #1d1405; background: linear-gradient(135deg, #f6d98f, #e0b25b); box-shadow: 0 10px 24px -10px rgba(224,178,91,.7); pointer-events: none; }
+.demo-badge .ic { width: 14px; height: 14px; }
+@media (max-width: 960px) { .demo-badge { left: auto; right: 12px; bottom: 12px; } }
+@media (max-width: 640px) { .role-hint { display: flex !important; flex-direction: column; } }
+.role-hint .demo-role span { display: block; flex: 1; padding: 0; border: 0; border-radius: 0; text-align: left; color: inherit; font-size: inherit; }
+.role-hint .demo-role small { display: block; }
